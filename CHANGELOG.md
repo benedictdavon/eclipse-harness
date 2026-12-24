@@ -2,7 +2,7 @@
 
 All notable changes are documented here. The project follows semantic versioning for the package and intentional versioning for its contract, policy, capability, and evaluation schemas.
 
-## 0.2.0 — Candidate draft
+## 0.2.0 — Unreleased, paused
 
 Evaluation-driven hardening release. Freezes and records 20 controlled cases and
 30 real-repository tasks, preserves the unmodified v0.1 baseline, and tightens
@@ -13,8 +13,8 @@ workflow state, scheduling, filesystem/git isolation, dependency provisioning,
 and integration remain host-owned.
 
 The frozen initial campaign and a separately frozen supplemental correction
-campaign are recorded. This remains a candidate draft pending PR review; it is
-not a declared completed release. See `docs/roadmap/v0.2/release-evidence.md`.
+campaign are recorded. Merged on 2026-08-31 but never released; development was
+paused in December 2026. See `docs/roadmap/v0.2/release-evidence.md`.
 
 ## 0.1.0 — 2026-08-12
 

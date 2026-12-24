@@ -4,7 +4,7 @@
   "plan_revision": 1,
   "plan_digest": "sha256:example-plan-v1",
   "task_id": "T001",
-  "task_contract_digest": "sha256:98c443bf08d48ef98ae28ed108af72b355cbe9b256d30cd1d515e631cacc48c4",
+  "task_contract_digest": "sha256:3a1651d398a73caf883c2e9ea7ecaa784918f7ad42be89292b04a6ea3cbb40d1",
   "attempt": 1,
   "status": "complete",
   "worker_identity": {
