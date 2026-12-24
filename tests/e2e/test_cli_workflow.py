@@ -38,6 +38,19 @@ def test_cli_validates_context_without_creating_runtime_state(capsys, tmp_path: 
     assert not (tmp_path / ".eclipse/runs").exists()
 
 
+def test_published_examples_validate_as_a_linked_chain() -> None:
+    root = Path(__file__).parents[2]
+    examples = root / "examples/contracts"
+    task = str(examples / "task.json")
+    result = str(examples / "result.json")
+    review = str(examples / "review.json")
+
+    assert main(["validate", result, "--kind", "result", "--task", task]) == 0
+    assert (
+        main(["validate", review, "--kind", "review", "--task", task, "--result", result]) == 0
+    )
+
+
 def test_cli_rejects_correctly_digested_result_outside_task_write_scope(
     capsys, tmp_path: Path  # type: ignore[no-untyped-def]
 ) -> None:

@@ -1,5 +1,8 @@
 # Eclipse Harness
 
+> **Status: paused (December 2026).** v0.2.0 was merged but never released, and
+> no further development is planned. See [Why this is paused](#why-this-is-paused).
+
 Coding work becomes difficult to review when tasks are ambiguous, dependencies
 are missed, or two workers modify overlapping files. Eclipse provides a
 skills-first protocol and optional Python validators for defining bounded task
@@ -143,11 +146,28 @@ recorded outcomes; those fixtures are evidence for the recorded inputs and
 host configuration, not a universal benchmark, cost-saving claim, or live
 agent comparison. Usage is labeled measured, estimated, or unavailable.
 
+## Why this is paused
+
+- **Coding agents caught up.** Subagents, custom roles, worktree isolation and
+  code review are now built into the tools Eclipse was meant to guide.
+- **The formal contracts went largely unused.** Writing down decisions, fixed
+  constraints, per-task files and checks was useful in practice. Passing
+  digest-linked JSON between roles was not needed.
+- **The benefit was never shown.** The evaluation compared v0.1 with v0.2 (5 of
+  55 against 8 of 55 evidence-supported outcomes). It had no run without
+  Eclipse and no token or cost data.
+- **Host details go stale quickly.** The reference policy pins older models.
+  [Current Codex documentation](https://learn.chatgpt.com/docs/agent-configuration/subagents.md)
+  also says a custom agent file does not override the parent's `sandbox_mode`,
+  so treat the generated read-only reviewer as an instruction, not enforcement.
+
+Before resuming, compare about ten real tasks with and without Eclipse.
+
 ## Candidate status and limitations
 
-The v0.2 branch is an evaluation-driven candidate/draft, not a completed
-release. Core tests, lint, type checks, and package-build results are recorded
-from the audited Linux/Python 3.12 checkout. The full GitHub Actions matrix
+v0.2 is an evaluation-driven candidate that was merged but not released. Core
+tests, lint, type checks, and package-build results are recorded from the
+audited Linux/Python 3.12 checkout. The full GitHub Actions matrix
 across Linux, Windows, macOS, and Python 3.10–3.14 is configured in
 `.github/workflows/ci.yml`, but a local pass is not a claim that every hosted
 matrix job currently passes.

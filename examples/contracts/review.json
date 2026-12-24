@@ -4,8 +4,8 @@
   "plan_revision": 1,
   "plan_digest": "sha256:example-plan-v1",
   "task_id": "T001",
-  "task_contract_digest": "sha256:98c443bf08d48ef98ae28ed108af72b355cbe9b256d30cd1d515e631cacc48c4",
-  "result_digest": "sha256:cdf4c7ccbb6443b9c03512be9e68edd8e7155d4917bced0102d6d54838447b5f",
+  "task_contract_digest": "sha256:3a1651d398a73caf883c2e9ea7ecaa784918f7ad42be89292b04a6ea3cbb40d1",
+  "result_digest": "sha256:5aff15a0db3d1e384e7f37597be1a95338d3719273a453da7ff647e3939ae631",
   "review_round": 1,
   "outcome": "accepted",
   "reviewer_identity": {
